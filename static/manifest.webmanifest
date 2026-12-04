@@ -1,0 +1,17 @@
+{
+  "name": "СмартФерма — Управление фермой",
+  "short_name": "СмартФерма",
+  "description": "Единая офлайн-платформа управления фермой: стадо, корма, ветеринария и пастбища.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F7F2",
+  "theme_color": "#1B5E20",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%231B5E20'/%3E%3Cpath d='M28 76 L64 36 L100 76 V100 H28 Z' fill='%23F5F7F2'/%3E%3Ccircle cx='64' cy='76' r='14' fill='%23D97706'/%3E%3C/svg%3E",
+      "sizes": "128x128",
+      "type": "image/svg+xml"
+    }
+  ]
+}
